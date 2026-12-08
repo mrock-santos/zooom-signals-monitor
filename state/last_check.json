@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-07T23:26:48.848224",
+  "last_run": "2026-12-08T21:38:15.620061",
   "clubs": {
     "real-madrid": {
       "whois": {
@@ -17,7 +17,7 @@
             "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
             "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
           ],
-          "last_checked": "2026-12-07T23:25:51.271275"
+          "last_checked": "2026-12-08T21:37:16.047796"
         }
       }
     },
@@ -36,7 +36,7 @@
           "status": [
             "published"
           ],
-          "last_checked": "2026-12-07T23:25:53.802153"
+          "last_checked": "2026-12-08T21:37:18.512537"
         }
       },
       "site_monitoring": {
@@ -61,7 +61,7 @@
           "status": [
             "published"
           ],
-          "last_checked": "2026-12-07T23:25:56.196555"
+          "last_checked": "2026-12-08T21:37:20.920058"
         }
       }
     },
@@ -79,7 +79,7 @@
           "status": [
             "clientTransferProhibited https://icann.org/epp#clientTransferProhibited"
           ],
-          "last_checked": "2026-12-07T23:25:58.484495"
+          "last_checked": "2026-12-08T21:37:27.383989"
         },
         "gremio.com.br": {
           "registrar": null,
@@ -92,7 +92,7 @@
           "status": [
             "published"
           ],
-          "last_checked": "2026-12-07T23:26:00.871213"
+          "last_checked": "2026-12-08T21:37:29.761291"
         }
       }
     },
@@ -109,7 +109,7 @@
           "status": [
             "published"
           ],
-          "last_checked": "2026-12-07T23:26:03.271472"
+          "last_checked": "2026-12-08T21:37:32.151086"
         }
       },
       "site_monitoring": {
@@ -135,20 +135,20 @@
             "ns3.aziondns.org"
           ],
           "status": [
-            "20261207 DSOK",
+            "20261208 DSOK",
             "published"
           ],
-          "last_checked": "2026-12-07T23:26:05.665834"
+          "last_checked": "2026-12-08T21:37:34.518119"
         }
       },
       "site_monitoring": {
         "/elenco": {
           "hash": "c0ff6241e7cf163e07c135a32316212e",
-          "last_checked": "2026-12-07T23:26:20.952276"
+          "last_checked": "2026-12-08T21:37:49.191598"
         },
         "/parceiros": {
           "hash": "53cbf3512b3fbb1dde400da0d5866dc0",
-          "last_checked": "2026-12-07T23:26:25.617717"
+          "last_checked": "2026-12-08T21:37:53.746801"
         }
       }
     },
@@ -168,17 +168,17 @@
             "ok https://icann.org/epp#ok",
             "ok https://www.icann.org/epp#ok"
           ],
-          "last_checked": "2026-12-07T23:26:09.034211"
+          "last_checked": "2026-12-08T21:37:37.759984"
         }
       },
       "site_monitoring": {
         "/es/futbol/primer-equipo/jugadores": {
           "hash": "339ea54d382b10c2ca9172c8d611a07e",
-          "last_checked": "2026-12-07T23:26:29.044747"
+          "last_checked": "2026-12-08T21:37:57.093073"
         },
         "/es/club/patrocinadores": {
           "hash": "45d88fec57b2bb41bdec4fe33ad333c9",
-          "last_checked": "2026-12-07T23:26:32.719722"
+          "last_checked": "2026-12-08T21:38:00.750639"
         }
       }
     },
@@ -195,17 +195,17 @@
           "status": [
             "published"
           ],
-          "last_checked": "2026-12-07T23:26:11.440080"
+          "last_checked": "2026-12-08T21:37:40.153053"
         }
       },
       "site_monitoring": {
         "/elenco": {
           "hash": "9d239532353525b157d730d40fad8830",
-          "last_checked": "2026-12-07T23:26:38.620375"
+          "last_checked": "2026-12-08T21:38:06.525988"
         },
         "/patrocinadores": {
           "hash": "9d239532353525b157d730d40fad8830",
-          "last_checked": "2026-12-07T23:26:45.848050"
+          "last_checked": "2026-12-08T21:38:12.619879"
         }
       }
     }
@@ -215,14 +215,14 @@
       "source": "site",
       "type": "page_error",
       "url": "https://www.santosfc.com.br/elenco-profissional",
-      "error": "403 Client Error: Forbidden for url: https://www.santosfc.com.br/elenco-profissional",
+      "error": "414 Client Error: Request-URI Too Large for url: https://www.santosfc.com.br/elenco-profissional",
       "critical": false
     },
     {
       "source": "site",
       "type": "page_error",
       "url": "https://www.santosfc.com.br/parceiros",
-      "error": "403 Client Error: Forbidden for url: https://www.santosfc.com.br/parceiros",
+      "error": "414 Client Error: Request-URI Too Large for url: https://www.santosfc.com.br/parceiros",
       "critical": false
     }
   ]
