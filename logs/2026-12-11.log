@@ -1,0 +1,6 @@
+2026-12-11 02:56:31 [INFO] Loaded 8 clubs from config
+2026-12-11 02:56:31 [INFO] Running WHOIS monitor...
+2026-12-11 02:56:59 [INFO] Running Site Monitoring...
+2026-12-11 02:56:59 [ERROR] Site check failed for https://www.santosfc.com.br/elenco-profissional: 414 Client Error: Request-URI Too Large for url: https://www.santosfc.com.br/elenco-profissional
+2026-12-11 02:56:59 [ERROR] Site check failed for https://www.santosfc.com.br/parceiros: 414 Client Error: Request-URI Too Large for url: https://www.santosfc.com.br/parceiros
+2026-12-11 02:57:29 [INFO] Run completed - 0 alerts sent, 0 monitor crashes, 2 page/domain errors

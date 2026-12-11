@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-10T00:25:42.450606",
+  "last_run": "2026-12-11T02:57:29.663541",
   "clubs": {
     "real-madrid": {
       "whois": {
@@ -17,7 +17,7 @@
             "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
             "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
           ],
-          "last_checked": "2026-12-10T00:24:45.167143"
+          "last_checked": "2026-12-11T02:56:32.480911"
         }
       }
     },
@@ -36,7 +36,7 @@
           "status": [
             "published"
           ],
-          "last_checked": "2026-12-10T00:24:47.812656"
+          "last_checked": "2026-12-11T02:56:34.880889"
         }
       },
       "site_monitoring": {
@@ -61,7 +61,7 @@
           "status": [
             "published"
           ],
-          "last_checked": "2026-12-10T00:24:50.286508"
+          "last_checked": "2026-12-11T02:56:37.226012"
         }
       }
     },
@@ -79,7 +79,7 @@
           "status": [
             "clientTransferProhibited https://icann.org/epp#clientTransferProhibited"
           ],
-          "last_checked": "2026-12-10T00:24:52.731659"
+          "last_checked": "2026-12-11T02:56:39.442834"
         },
         "gremio.com.br": {
           "registrar": null,
@@ -92,7 +92,7 @@
           "status": [
             "published"
           ],
-          "last_checked": "2026-12-10T00:24:55.206973"
+          "last_checked": "2026-12-11T02:56:41.840567"
         }
       }
     },
@@ -109,7 +109,7 @@
           "status": [
             "published"
           ],
-          "last_checked": "2026-12-10T00:24:57.683288"
+          "last_checked": "2026-12-11T02:56:44.252275"
         }
       },
       "site_monitoring": {
@@ -135,20 +135,20 @@
             "ns3.aziondns.org"
           ],
           "status": [
-            "20261209 DSOK",
+            "20261210 DSOK",
             "published"
           ],
-          "last_checked": "2026-12-10T00:25:00.153880"
+          "last_checked": "2026-12-11T02:56:46.602609"
         }
       },
       "site_monitoring": {
         "/elenco": {
           "hash": "c0ff6241e7cf163e07c135a32316212e",
-          "last_checked": "2026-12-10T00:25:14.509947"
+          "last_checked": "2026-12-11T02:57:01.876472"
         },
         "/parceiros": {
           "hash": "53cbf3512b3fbb1dde400da0d5866dc0",
-          "last_checked": "2026-12-10T00:25:19.220939"
+          "last_checked": "2026-12-11T02:57:08.120125"
         }
       }
     },
@@ -168,17 +168,17 @@
             "ok https://icann.org/epp#ok",
             "ok https://www.icann.org/epp#ok"
           ],
-          "last_checked": "2026-12-10T00:25:02.956095"
+          "last_checked": "2026-12-11T02:56:50.105431"
         }
       },
       "site_monitoring": {
         "/es/futbol/primer-equipo/jugadores": {
           "hash": "339ea54d382b10c2ca9172c8d611a07e",
-          "last_checked": "2026-12-10T00:25:22.797302"
+          "last_checked": "2026-12-11T02:57:12.050964"
         },
         "/es/club/patrocinadores": {
           "hash": "45d88fec57b2bb41bdec4fe33ad333c9",
-          "last_checked": "2026-12-10T00:25:26.418244"
+          "last_checked": "2026-12-11T02:57:15.638802"
         }
       }
     },
@@ -195,17 +195,17 @@
           "status": [
             "published"
           ],
-          "last_checked": "2026-12-10T00:25:05.431449"
+          "last_checked": "2026-12-11T02:56:52.450030"
         }
       },
       "site_monitoring": {
         "/elenco": {
           "hash": "9d239532353525b157d730d40fad8830",
-          "last_checked": "2026-12-10T00:25:33.454352"
+          "last_checked": "2026-12-11T02:57:21.577219"
         },
         "/patrocinadores": {
           "hash": "9d239532353525b157d730d40fad8830",
-          "last_checked": "2026-12-10T00:25:39.450400"
+          "last_checked": "2026-12-11T02:57:26.663369"
         }
       }
     }
