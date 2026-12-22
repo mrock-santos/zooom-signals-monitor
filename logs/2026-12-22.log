@@ -1,0 +1,10 @@
+2026-12-22 17:17:23 [INFO] Loaded 8 clubs from config
+2026-12-22 17:17:23 [INFO] Running WHOIS monitor...
+2026-12-22 17:17:51 [INFO] Running Site Monitoring...
+2026-12-22 17:17:51 [ERROR] Site check failed for https://www.santosfc.com.br/elenco-profissional: 414 Client Error: Request-URI Too Large for url: https://www.santosfc.com.br/elenco-profissional
+2026-12-22 17:17:52 [ERROR] Site check failed for https://www.santosfc.com.br/parceiros: 414 Client Error: Request-URI Too Large for url: https://www.santosfc.com.br/parceiros
+2026-12-22 17:18:23 [INFO] Site change detected: Barcelona - /es/futbol/primer-equipo/jugadores
+2026-12-22 17:18:23 [INFO] Telegram alert sent successfully
+2026-12-22 17:18:23 [INFO] Site change detected: Barcelona - /es/club/patrocinadores
+2026-12-22 17:18:24 [INFO] Telegram alert sent successfully
+2026-12-22 17:18:24 [INFO] Run completed - 2 alerts sent, 0 monitor crashes, 2 page/domain errors
